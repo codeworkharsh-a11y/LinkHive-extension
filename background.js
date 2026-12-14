@@ -97,9 +97,9 @@ function setStorageData(key, val) {
             if (chrome.runtime.lastError) {
               console.warn('[LinkHive] Sync storage write failed (quota?):', chrome.runtime.lastError.message);
               // Remove from sync to avoid stale data
-              chrome.storage.sync.remove(key, () => {
-                if (chrome.runtime.lastError) { /* ignore */ }
-              });
+              //chrome.storage.sync.remove(key, () => {
+                //if (chrome.runtime.lastError) { /* ignore */ }
+              //});
             }
           });
         } catch (e) {
