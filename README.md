@@ -2,6 +2,17 @@
 
 A personal bookmark and productivity dashboard for your browser's new tab page.
 
+## Why LinkHive?
+
+Every time you open a new browser tab, you usually see an empty screen, random news, or a messy bar of tiny bookmarks. I wanted a calmer, cleaner place to start—where all my favorite websites, daily tasks, and quick notes live together on one simple screen.
+
+That's why I made **LinkHive**. It turns your New Tab page into your own personal home screen:
+
+- **Neat Bookmarks:** Group your favorite sites into clean tabs and search anything fast.
+- **Built-in Widgets:** Track your **Daily To-Do**, **Notepads**, **Calendar**, and **Weather** in one place.
+- **Your Style:** Pick custom **Wallpapers**, tweak the layout, or hide your screen in one click with **Privacy Mode**.
+- **Quick Save & Backup:** Save any page with **`Alt + Shift + S`** and optionally back up your setup across devices.
+
 ## Preview
 
 ### Home Dashboard
