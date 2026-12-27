@@ -2,6 +2,16 @@
 
 A personal bookmark and productivity dashboard for your browser's new tab page.
 
+## Preview
+
+### Home Dashboard
+![LinkHive Home Dashboard](docs/ScreenShots/Screenshot%202026-12-27%20154715.png)
+
+### Settings & Customization
+| General Settings | Wallpapers | Widgets |
+| :---: | :---: | :---: |
+| ![General Settings](docs/ScreenShots/Screenshot%202026-12-27%20154826.png) | ![Wallpaper Selection](docs/ScreenShots/Screenshot%202026-12-27%20154905.png) | ![Widgets Settings](docs/ScreenShots/Screenshot%202026-12-27%20154930.png) |
+
 ## Download & Setup Guide
 
 Follow these simple steps to install **LinkHive** in **Brave**, **Google Chrome**, **Microsoft Edge**, or any Chromium-based browser:
